@@ -6,11 +6,11 @@ To perform basic and advanced data analysis on the Netflix dataset using Pandas,
 
 **Procedure / Algorithm**
 
-  1)Load dataset (netflix_titles.csv).
-  2)Count movies vs TV shows.
-  3)Group by country → top contributors.
-  4)Create pivot table (release year vs type).
-  5)Visualize with bar & line charts.
+- Load dataset (netflix_titles.csv).
+- Count movies vs TV shows.
+- Group by country → top contributors.
+- Create pivot table (release year vs type).
+- Visualize with bar & line charts.
 
 **Program**
 
@@ -386,4 +386,5 @@ print(rating_distribution.unstack(fill_value=0))
 
 
 **Result**
+
 The Netflix Shows and Movies dataset was successfully loaded and analyzed using Pandas. Missing values and duplicate records were handled, and data indexing, sorting, statistical analysis, grouping, concatenation, merging, MultiIndex and pivot tables were performed successfully.
